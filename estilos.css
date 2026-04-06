@@ -1,0 +1,126 @@
+:root {
+    --fondo-profundo: #0a0118;
+    --morado-card: #1d0933;
+    --morado-brillante: #9d4edd;
+    --fucsia: #ff00ff;
+    --spotify-verde: #1DB954;
+    --blanco: #ffffff;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--fondo-profundo);
+    color: var(--blanco);
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    scroll-behavior: smooth;
+}
+
+header {
+    text-align: center;
+    padding: 4rem 1rem;
+    background-color: #000000;
+    border-bottom: 3px solid var(--morado-brillante);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 3.5rem;
+    text-shadow: 0 0 15px var(--morado-brillante);
+    text-transform: uppercase;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: var(--morado-card);
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: var(--blanco);
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+nav a:hover { color: var(--fucsia); }
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 15px;
+}
+
+h2 {
+    text-align: center;
+    color: var(--morado-brillante);
+    margin: 50px 0 30px;
+}
+
+.contenedor-vertical {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.tarjeta-video {
+    background-color: var(--morado-card);
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.video-wrapper video, .img-wrapper img {
+    width: 100%;
+    border-radius: 12px;
+    display: block;
+}
+
+.img-wrapper img {
+    height: 400px;
+    object-fit: cover;
+}
+
+audio { width: 100%; margin-top: 10px; }
+
+.botones-accion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.enlace-spotify {
+    text-decoration: none;
+    color: var(--spotify-verde);
+    border: 1px solid var(--spotify-verde);
+    padding: 8px 15px;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.enlace-spotify:hover {
+    background-color: var(--spotify-verde);
+    color: #000;
+}
+
+.enlace-siguiente {
+    color: var(--morado-brillante);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 50px;
+    background-color: #000;
+    margin-top: 50px;
+    color: #444;
+}
